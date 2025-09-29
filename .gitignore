@@ -1,5 +1,2 @@
-#dependencies
-node-modules/
-
-#environment variables
+node_modules/
 .env
