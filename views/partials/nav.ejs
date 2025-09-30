@@ -1,12 +1,32 @@
 <nav>
-    <div class="site-title">
-      <a href="/"><h1>BlogPost</h1></a>
-    </div>
-    <ul>
-      <li><a href="/blogs">Blogs</a></li>
-      <li><a href="/about">About</a></li>
-      <li><a href="/blogs/newblog">New Blog</a></li>
-      <li><a href="/auth/logout">Logout</a></li>
-    </ul>
-  </nav>
-  
+  <div class="site-title">
+    <a href="/"><h1>BlogPost</h1></a>
+  </div>
+
+  <!-- Hamburger -->
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Navigation Links -->
+  <ul id="nav-links">
+    <li><a href="/blogs">Blogs</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/blogs/newblog">New Blog</a></li>
+    <li><a href="/auth/logout">Logout</a></li>
+  </ul>
+</nav>
+
+<script>
+  // Toggle mobile menu
+  document.addEventListener("DOMContentLoaded", () => {
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("nav-links");
+
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  });
+</script>
