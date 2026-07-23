@@ -106,6 +106,72 @@ nav ul li a:hover {
   border-radius: 2px;
 }
 
+
+
+
+/* ===== Single Blog Page ===== */
+
+.single_blog {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.single_blog_head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.heading-single h1 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.single_blog_icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.back-icon,
+.icon-delete-btn {
+  color: #333;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.icon-delete-btn i,
+.back-icon i {
+  font-size: 28px;
+}
+
+.icon-delete-btn:hover,
+.back-icon:hover {
+  color: #0077cc;
+}
+
+.single_blog p {
+  margin: 15px 0;
+  line-height: 1.8;
+  color: #555;
+}
+
+.single_blog em {
+  color: #777;
+  font-style: italic;
+}
+
+
+
+
+
 /* Responsive styles */
 @media (max-width: 768px) {
   #nav-links {
